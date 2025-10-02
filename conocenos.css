@@ -100,8 +100,7 @@
 }
 
 .historia-imagen img {
-    max-width: 500px;
-    border-radius: 5px;
+    width: 400px;
 }
 
 .historia-texto {
@@ -109,6 +108,24 @@
     max-width: 500px;
     font-size: 18px;
     line-height: 1.6;
+    text-align: justify;
+}
+
+.historia-texto sub {
+    font-family: 'Montserrat', sans-serif;
+    max-width: 500px;
+    font-size: 20px;
+    font-weight: bolder;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.historia-texto-sub {
+    font-family: 'Montserrat', sans-serif;
+    max-width: 500px;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
 }
 
 .historia-galeria {
@@ -121,6 +138,7 @@
 
 .historia-galeria img {
     width: 250px;
+    height: 250px;
     background: white;
     padding: 10px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.3);
